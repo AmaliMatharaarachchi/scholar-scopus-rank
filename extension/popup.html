@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      width: 220px;
+      padding: 12px;
+    }
+
+    label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+    }
+
+    .hint {
+      margin-top: 10px;
+      color: #666;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <label>
+    <input type="checkbox" id="toggle">
+    Show journal quality labels
+  </label>
+
+  <div class="hint">
+    API calls only run when this is enabled.
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

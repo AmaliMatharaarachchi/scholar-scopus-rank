@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Scholar Scopus Rank",
+  "version": "0.3.0",
+  "description": "Show Scopus/CiteScore labels on Google Scholar when enabled.",
+  "permissions": ["storage"],
+  "host_permissions": ["http://127.0.0.1:8000/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Scholar Scopus Rank"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://scholar.google.com/*",
+        "https://scholar.google.com.au/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
